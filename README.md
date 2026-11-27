@@ -13,10 +13,6 @@ most of my work lives in private repos. a few things i can share:
   scheduled claude agent with guardrails
 - [canyoureadthesmallprint](https://github.com/d-lawler/canyoureadthesmallprint): checks the legal copy on ad artwork against wcag, in the browser. Built with Rust, because it's fast and ... cool?
 
-[davidlawler.ie](https://davidlawler.ie) / david@davidlawler.ie
-
-[r-a-d.website](https://r-a-d.website) / email@r-a-d.website
-
-
+[davidlawler.ie](https://davidlawler.ie)
 
 https://github.com/user-attachments/assets/5d78edfa-4374-411f-913f-6e3bfcbaaa10
