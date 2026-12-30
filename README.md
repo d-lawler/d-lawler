@@ -8,7 +8,7 @@ some personal projects:
   a favicon that's a live window onto it, and video that only loads what you watch
 - [davidlawler.ie](https://github.com/d-lawler/davidlawler.ie): personal site. text that diffs
   itself word by word and only animates what changed
-- [calendave](https://github.com/d-lawler/calendave): events in london i like, kept fresh by a
+- [calendave](https://github.com/d-lawler/calendave): events in london i like, kept fresh by
   scheduled github actions
 - [canyoureadthesmallprint](https://github.com/d-lawler/canyoureadthesmallprint): checks the legal copy on ad artwork against wcag, in the browser. built with rust.
 
