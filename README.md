@@ -12,6 +12,4 @@ some personal projects:
   scheduled github actions
 - [canyoureadthesmallprint](https://github.com/d-lawler/canyoureadthesmallprint): checks the legal copy on ad artwork against wcag, in the browser. built with rust.
 
-[davidlawler.ie](https://davidlawler.ie)
-
 https://github.com/user-attachments/assets/5d78edfa-4374-411f-913f-6e3bfcbaaa10
